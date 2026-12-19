@@ -1,0 +1,20 @@
+INFO Server started
+INFO User logged in
+WARNING High memory usage
+ERROR Database connection failed
+INFO Request processed
+INFO User logged out
+ERROR File not found
+WARNING Slow network
+INFO Server running
+ERROR Payment failed
+INFO New user registered
+WARNING CPU usage high
+INFO Backup completed
+ERROR Connection timeout
+INFO Request received
+WARNING Disk space low
+INFO Data saved
+ERROR Authentication failed
+INFO Server response successful
+INFO System running normally
